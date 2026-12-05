@@ -11,7 +11,7 @@ def classify_pulse(us):
     return "YÜKSEK"
 
 
-SEHİRLER={
+SEHIRLER={
     1: "Ankara",
     2: "İzmir",
     3: "Bursa",
@@ -19,8 +19,8 @@ SEHİRLER={
     5: "Adana",
 }
 def select_city(sehir_id):
-    if sehir_id in SEHİRLER:
-        return SEHİRLER[sehir_id]
+    if sehir_id in SEHIRLER:
+        return SEHIRLER[sehir_id]
     return None
 
 print("valid_pulse(1500) =", valid_pulse(1500))   # True
@@ -36,3 +36,14 @@ print("select_city(9) =", select_city(9))   # None
 sonuc = select_city(9)
 if sonuc is None:
     print("Bu ID'ye ait şehir yok, koli geçersiz.")
+
+def battery_ok(voltaj):
+ if voltaj>=7.0:
+     return True
+ else :
+      return False
+
+print(battery_ok(6.5))
+print(battery_ok(7.0))
+ 
+print(battery_ok(8.2))

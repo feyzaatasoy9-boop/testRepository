@@ -1,0 +1,6 @@
+dolu=set()
+dolu.add("ANKARA")
+dolu.add("ANKARA")
+print(dolu)
+print(len(dolu))
+print("ANKARA" in dolu)
