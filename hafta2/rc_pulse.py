@@ -6,4 +6,4 @@ elif pulse<1300:
 elif pulse <=1700:
     print("Orta")
 else:
-    print("Yüksek")
+
